@@ -1,6 +1,6 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "sink",
+  "name": "mca-shortenlink",
   "main": ".output/server/index.mjs",
   "assets": {
     "binding": "ASSETS",
@@ -27,14 +27,14 @@
   },
   "analytics_engine_datasets": [
     {
-      "binding": "ANALYTICS",
+      "binding": "WAE",
       "dataset": "sink"
     }
   ],
   "kv_namespaces": [
     {
       "binding": "KV",
-      "preview_id": "ef93d42dc4b34969bab404d2e80f8dd3",
+      "preview_id": "e48cde3d13454fbfa5a51441e2b00cde",
       "id": "e48cde3d13454fbfa5a51441e2b00cde" // IMPORTANT: Change this to your KV namespace ID
     }
   ],
@@ -42,7 +42,7 @@
     {
       "binding": "R2",
       "preview_bucket_name": "sink",
-      "bucket_name": "sink" // IMPORTANT: Change this to your R2 bucket name, or create one with `wrangler r2 bucket create sink`
+      "bucket_name": "sink" // IMPORTANT: Change  this to your R2 bucket name, or create one with `wrangler r2 bucket create sink`
     }
   ],
   "triggers": {
